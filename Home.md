@@ -1,6 +1,15 @@
-# Issue #42
+# CAMAAR Grupo 2
 
-## Descrição da Issue:
+### Sistema para avaliação de  atividades acadêmicas remotas do CIC
+
+## Grupo Responsável por melhorar a visualização dos relatórios de respostas:
+
+## Roles: 
+### Scrum Master:
+* Vanessa Paixão Costa
+
+### Product Owner:
+* Vitor Camilo Lemos -  
 Eu como administrador
 Quero visualizar as avaliações de todas a turmas de uma maneira rápida e simples
 A fim de avaliar o desempenho das turmas do CIC no semestre atual
