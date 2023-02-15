@@ -1,0 +1,1 @@
+Foi criada uma query que pega as respostas dos questionários pela rota `get '/surveys/:id/answers', to: 'surveys#show_answers'`
