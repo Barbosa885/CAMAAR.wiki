@@ -1,0 +1,1 @@
+Foi gerada a documentação dos métodos e dos testes do backend utilizando o RDoc
