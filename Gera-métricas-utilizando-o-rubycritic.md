@@ -1,0 +1,1 @@
+Foram geradas as métricas dos testes e das funções do projeto utilizando o rubycritic que podem ser vizualizadas acessando a página tmp/rubycritic/overview.html
