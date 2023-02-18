@@ -1,1 +1,1 @@
-Foi gerada a documentação dos métodos e dos testes do backend utilizando o RDoc
+Foi gerada a documentação dos métodos e dos testes do backend utilizando o RDoc que pode ser acessada no arquivo doc/index.html
